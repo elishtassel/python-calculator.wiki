@@ -1,1 +1,1 @@
-Welcome to the python-calculator wiki!
+[Ответы на частые вопросы](Инструкция)
